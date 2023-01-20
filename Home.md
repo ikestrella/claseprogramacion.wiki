@@ -1,5 +1,5 @@
 # Taller 13: Construcción de wiki
-## Sistemas Operativos ![](https://www.ymant.com/wp-content/uploads/sistemas-operativos-YMANT.png)
+## Sistemas Operativos ![Fuente: Google](https://www.areatecnologia.com/informatica/imagenes/so.jpg)
 
 asdasd
 ## Sistemas de Información

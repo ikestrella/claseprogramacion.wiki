@@ -1,4 +1,3 @@
-# SISTEMAS OPERATIVOS
-Subtemas
-descripción..
-
+# Sistemas operativos
+## Subtemas
+ala

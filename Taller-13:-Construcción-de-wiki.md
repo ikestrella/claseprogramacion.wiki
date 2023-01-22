@@ -1,9 +1,14 @@
-# Sistemas Operativos y Sistemas de Informacion 
+# **Sistemas Operativos y Sistemas de Información** 
 
-## Sistemas Operativos 
+## **Sistemas Operativos** 
+El sistema operativo es el software que coordina y dirige todos los servicios y aplicaciones que utiliza el usuario en una computadora, por eso es el más importante y fundamental. Se trata de programas que permiten y regulan los aspectos más básicos del sistema. Los sistemas operativos más utilizados son Windows, Linux, OS/2 y DOS.
+
 ![Fuente: Google](https://www.areatecnologia.com/informatica/imagenes/so.jpg)
 
-### ¿Qué es el Sistema Operativo?
+
+
+### **1. ¿Qué es el Sistema Operativo?**
+
 Un Sistema Operativo (SO) es un programa (software) que cuando arrancamos o iniciamos el ordenador se encarga de gestionar todos los recursos del sistema informático permitiendo así la comunicación entre el usuario y el ordenador.
 
 Los recursos que gestiona son tanto del hardware (partes físicas, disco duro, pantalla, teclado, etc.) como del software (programas e instrucciones).
@@ -23,7 +28,11 @@ En su sentido más general, un SO es un software que permite a un usuario ejecut
 Los sistemas operativos generalmente vienen precargados en cualquier ordenador cuando lo compramos.
 
 La mayoría de la gente usa el sistema operativo que viene por defecto en su ordenador o en su SmartPhone, pero es posible actualizarlo o incluso cambiarlo por otro diferente.
-### ¿Para Qué sirve el Sistema Operativo?
+
+
+
+### **2.¿Para Qué sirve el Sistema Operativo?**
+
 Los sistemas operativos utilizan imágenes y botones para poder comunicarnos con el ordenador de forma sencilla y fácil para decirle lo que queremos hacer en cada momento a nuestro ordenador.
 
 Su función principal es la de darnos las herramientas necesarias para poder controlar nuestra computadora y poder hacer uso de ella, de la forma más cómoda y sencilla posible.
@@ -33,8 +42,13 @@ Las funciones básicas del Sistema Operativo son administrar los recursos del or
 Algunas cosas más concretas que puede realizar un Sistema Operativo son:
 
 El sistema operativo es la única gran pieza de software que ejecuta los programas y se encarga de todo lo demás
-### Tipos de Sistemas Operativos
+
+
+
+### **3. Tipos de Sistemas Operativos**
+
 Ha nivel de usuario de un PC, podemos decir que hay dos tipos de Sistemas Operativos: SO para PC y SO para Teléfonos Móviles.
+
 ![image](https://user-images.githubusercontent.com/116619952/213880214-63941288-d056-486f-895a-9c0fd390841e.png) 
 ![image](https://user-images.githubusercontent.com/116619952/213880220-6d387b33-c277-4d47-ac96-6497cd8b5b60.png)
 
@@ -42,14 +56,31 @@ Ha nivel de usuario de un PC, podemos decir que hay dos tipos de Sistemas Operat
 
 Pero también hay una amplia familia de sistemas operativos categorizados según los tipos de ordenadores que controlan y el tipo de aplicaciones que admiten.
 
-Las 4 categorías para este tipo de SO son:SO en tiempo real, SO Usuario Único Tarea Única, SO Usuario Único Multitarea y SO Multiusuario (más adelante veremos estos uno a uno).
+Las 4 categorías para este tipo de SO son:SO en tiempo real, SO Usuario Único Tarea Única, SO Usuario Único Multitarea y SO Multiusuario.
 
 Pero también podemos clasificarlos como sistemas operativos de pago y sistemas operativos libres.
 
-Los de pago, tienen un coste económico y los libres son gratuitos para usar, modificar y distribuir.
-
-Si quieres saber más sobre los libres visita: sistemas operativos libres
-
 Por último decir que también hay Sistemas Operativos en la Nube, si quieres saber más sobre este tipo sigue el enlace anterior, aquí no hablaremos de este tipo.
+
+### **4. Componentes de un sistema operativo**
+El sistema operativo posee tres componentes esenciales o paquetes de software que permiten la interacción con el hardware
+
+*  Sistema de archivos. Es el registro de archivos donde adquieren una estructura arbórea.
+
+*  Interpretación de comandos. Se logra con aquellos componentes que permiten la interpretación de los comandos, que tienen como función comunicar las órdenes dadas por el usuario en un lenguaje que el hardware pueda interpretar (sin que aquel que dé las órdenes conozca dicho lenguaje).
+*  Núcleo. Permite el funcionamiento en cuestiones básicas como la comunicación, entrada y salida de datos, gestión de procesos y la memoria, entre otros.
+
+
+
+
+### **5. Características de un sistema operativo**
+* Es el intermediario entre el usuario y el hardware.
+* Es necesario para el funcionamiento de todos los computadores, tabletas y teléfonos móviles.
+* Otorga seguridad y protege a los programas y archivos del ordenador.
+* Está diseñado para ser amigable con el usuario y fácil de usar.
+* Permite administrar de manera eficiente los recursos del ordenador.
+* La mayoría requiere del pago de una licencia para su uso.
+* Permite interactuar con varios dispositivos.
+* Es progresivo, ya que existen constantemente nuevas versiones que se actualizan y adaptan a las necesidades del usuario.
 
 ## Sistemas de Información

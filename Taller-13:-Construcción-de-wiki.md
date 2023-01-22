@@ -1,13 +1,13 @@
 # **Sistemas Operativos y Sistemas de Información** 
 
-## **Sistemas Operativos** 
+## **1. Sistemas Operativos** 
 El sistema operativo es el software que coordina y dirige todos los servicios y aplicaciones que utiliza el usuario en una computadora, por eso es el más importante y fundamental. Se trata de programas que permiten y regulan los aspectos más básicos del sistema. Los sistemas operativos más utilizados son Windows, Linux, OS/2 y DOS.
 
 ![Fuente: Google](https://www.areatecnologia.com/informatica/imagenes/so.jpg)
 
 
 
-### **1. ¿Qué es el Sistema Operativo?**
+### **1.1 ¿Qué es el Sistema Operativo?**
 
 Un Sistema Operativo (SO) es un programa (software) que cuando arrancamos o iniciamos el ordenador se encarga de gestionar todos los recursos del sistema informático permitiendo así la comunicación entre el usuario y el ordenador.
 
@@ -31,7 +31,7 @@ La mayoría de la gente usa el sistema operativo que viene por defecto en su ord
 
 
 
-### **2.¿Para Qué sirve el Sistema Operativo?**
+### **1.2 ¿Para Qué sirve el Sistema Operativo?**
 
 Los sistemas operativos utilizan imágenes y botones para poder comunicarnos con el ordenador de forma sencilla y fácil para decirle lo que queremos hacer en cada momento a nuestro ordenador.
 
@@ -45,7 +45,7 @@ El sistema operativo es la única gran pieza de software que ejecuta los program
 
 
 
-### **3. Tipos de Sistemas Operativos**
+### **1.3 Tipos de Sistemas Operativos**
 
 Ha nivel de usuario de un PC, podemos decir que hay dos tipos de Sistemas Operativos: SO para PC y SO para Teléfonos Móviles.
 
@@ -62,7 +62,7 @@ Pero también podemos clasificarlos como sistemas operativos de pago y sistemas 
 
 Por último decir que también hay Sistemas Operativos en la Nube, si quieres saber más sobre este tipo sigue el enlace anterior, aquí no hablaremos de este tipo.
 
-### **4. Componentes de un sistema operativo**
+### **1.4 Componentes de un sistema operativo**
 El sistema operativo posee tres componentes esenciales o paquetes de software que permiten la interacción con el hardware
 
 *  Sistema de archivos. Es el registro de archivos donde adquieren una estructura arbórea.
@@ -73,7 +73,7 @@ El sistema operativo posee tres componentes esenciales o paquetes de software qu
 
 
 
-### **5. Características de un sistema operativo**
+### **1.5 Características de un sistema operativo**
 * Es el intermediario entre el usuario y el hardware.
 * Es necesario para el funcionamiento de todos los computadores, tabletas y teléfonos móviles.
 * Otorga seguridad y protege a los programas y archivos del ordenador.
@@ -83,4 +83,4 @@ El sistema operativo posee tres componentes esenciales o paquetes de software qu
 * Permite interactuar con varios dispositivos.
 * Es progresivo, ya que existen constantemente nuevas versiones que se actualizan y adaptan a las necesidades del usuario.
 
-## Sistemas de Información
+## **2. Sistemas de Información**

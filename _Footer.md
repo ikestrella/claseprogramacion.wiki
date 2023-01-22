@@ -1,1 +1,1 @@
-Taller Wiki
+Taller Construcción de una Wiki

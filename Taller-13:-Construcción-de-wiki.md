@@ -1,13 +1,13 @@
 # **Sistemas Operativos y Sistemas de Información** 
 
-## **1. Sistemas Operativos** 
-El sistema operativo es el software que coordina y dirige todos los servicios y aplicaciones que utiliza el usuario en una computadora, por eso es el más importante y fundamental. Se trata de programas que permiten y regulan los aspectos más básicos del sistema. Los sistemas operativos más utilizados son Windows, Linux, OS/2 y DOS.
+# **1. Sistemas Operativos**
+`El sistema operativo es el software que coordina y dirige todos los servicios y aplicaciones que utiliza el usuario en una computadora, por eso es el más importante y fundamental. Se trata de programas que permiten y regulan los aspectos más básicos del sistema. Los sistemas operativos más utilizados son Windows, Linux, OS/2 y DOS.`
 
 ![Fuente: Google](https://www.areatecnologia.com/informatica/imagenes/so.jpg)
 
 
 
-### **1.1 ¿Qué es el Sistema Operativo?**
+## **1.1 ¿Qué es el Sistema Operativo?**
 
 Un Sistema Operativo (SO) es un programa (software) que cuando arrancamos o iniciamos el ordenador se encarga de gestionar todos los recursos del sistema informático permitiendo así la comunicación entre el usuario y el ordenador.
 
@@ -31,7 +31,7 @@ La mayoría de la gente usa el sistema operativo que viene por defecto en su ord
 
 
 
-### **1.2 ¿Para Qué sirve el Sistema Operativo?**
+## **1.2 ¿Para Qué sirve el Sistema Operativo?**
 
 Los sistemas operativos utilizan imágenes y botones para poder comunicarnos con el ordenador de forma sencilla y fácil para decirle lo que queremos hacer en cada momento a nuestro ordenador.
 
@@ -45,7 +45,7 @@ El sistema operativo es la única gran pieza de software que ejecuta los program
 
 
 
-### **1.3 Tipos de Sistemas Operativos**
+## **1.3 Tipos de Sistemas Operativos**
 
 Ha nivel de usuario de un PC, podemos decir que hay dos tipos de Sistemas Operativos: SO para PC y SO para Teléfonos Móviles.
 
@@ -62,7 +62,7 @@ Pero también podemos clasificarlos como sistemas operativos de pago y sistemas 
 
 Por último decir que también hay Sistemas Operativos en la Nube, si quieres saber más sobre este tipo sigue el enlace anterior, aquí no hablaremos de este tipo.
 
-### **1.4 Componentes de un sistema operativo**
+## **1.4 Componentes de un sistema operativo**
 El sistema operativo posee tres componentes esenciales o paquetes de software que permiten la interacción con el hardware
 
 *  Sistema de archivos. Es el registro de archivos donde adquieren una estructura arbórea.
@@ -73,7 +73,7 @@ El sistema operativo posee tres componentes esenciales o paquetes de software qu
 
 
 
-### **1.5 Características de un sistema operativo**
+## **1.5 Características de un sistema operativo**
 * Es el intermediario entre el usuario y el hardware.
 * Es necesario para el funcionamiento de todos los computadores, tabletas y teléfonos móviles.
 * Otorga seguridad y protege a los programas y archivos del ordenador.
@@ -83,4 +83,16 @@ El sistema operativo posee tres componentes esenciales o paquetes de software qu
 * Permite interactuar con varios dispositivos.
 * Es progresivo, ya que existen constantemente nuevas versiones que se actualizan y adaptan a las necesidades del usuario.
 
-## **2. Sistemas de Información**
+#  **2. Sistemas de Información**
+`Un sistema de información es un conjunto de datos vinculados entre sí para la obtención de objetivos empresariales. Ayuda en la gestión y administración de los datos e información que integran una compañía y le dan un uso correcto y óptimo para el mejoramiento de procesos y operaciones internas.`
+
+## 2.1 ¿Qué es un sistema de información?
+Cuando se habla de un sistema de información (SI) se refiere a un conjunto ordenado de mecanismos que tienen como fin la administración de datos y de información, de manera que puedan ser recuperados y procesados fácil y rápidamente.
+
+Todo sistema de información se compone de una serie de recursos interconectados y en interacción, dispuestos del modo más conveniente en base al propósito informativo trazado, como puede ser recabar información personal, procesar estadísticas, organizar archivos, etc. Estos recursos pueden ser:
+
+* Recursos humanos. Personal de variada índole y destrezas.
+* Datos. Cualquier tipo de información masiva que precisa de organizarse.
+* Actividades. Procedimientos, pasos a seguir, estaciones de trabajo, etc.
+* Recursos informáticos. Aquellos determinados por la tecnología.
+Se debe destacar que no es lo mismo un sistema de información que un sistema informático, si bien estos últimos constituyan a menudo el grueso de los recursos de un SI. Pero existen muchos otros métodos para los sistemas de información, que no necesariamente pasan por la informática.
